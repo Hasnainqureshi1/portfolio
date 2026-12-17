@@ -1,0 +1,2432 @@
+{
+  "date": "2026-12-17",
+  "live_sitemap_status": 200,
+  "live_sitemap_urls": [
+    "https://hasnainqureshi.online/",
+    "https://hasnainqureshi.online/project-case-study-1.html",
+    "https://hasnainqureshi.online/project-case-study-2.html",
+    "https://hasnainqureshi.online/project-case-study-3.html",
+    "https://hasnainqureshi.online/insights/service-marketplace-mvp-checklist/",
+    "https://hasnainqureshi.online/insights/jev-ai-vs-chatgpt-claude/",
+    "https://hasnainqureshi.online/project-case-study-4.html",
+    "https://hasnainqureshi.online/services/saas-mvp-development/",
+    "https://hasnainqureshi.online/services/nextjs-development/",
+    "https://hasnainqureshi.online/services/commercial-property-websites/",
+    "https://hasnainqureshi.online/services/service-marketplace-app-development/",
+    "https://hasnainqureshi.online/tools/",
+    "https://hasnainqureshi.online/tools/website-cost-calculator/",
+    "https://hasnainqureshi.online/tools/website-brief-builder/",
+    "https://hasnainqureshi.online/tools/website-health-check/",
+    "https://hasnainqureshi.online/tools/image-optimizer/",
+    "https://hasnainqureshi.online/tools/website-mockup-generator/",
+    "https://hasnainqureshi.online/tools/website-feedback-tool/",
+    "https://hasnainqureshi.online/tools/csv-cleaner/",
+    "https://hasnainqureshi.online/insights/fix-csv-import-errors/",
+    "https://hasnainqureshi.online/insights/csv-column-mapping/",
+    "https://hasnainqureshi.online/insights/website-redesign-brief-example/",
+    "https://hasnainqureshi.online/insights/commercial-property-website-checklist/",
+    "https://hasnainqureshi.online/insights/duplicate-customer-ids-csv/",
+    "https://hasnainqureshi.online/insights/hubspot-contacts-csv-preparation/",
+    "https://hasnainqureshi.online/insights/website-feedback-developer-handoff/",
+    "https://hasnainqureshi.online/insights/service-marketplace-operator-dashboard/",
+    "https://hasnainqureshi.online/services/data-import-integration/",
+    "https://hasnainqureshi.online/privacy/",
+    "https://hasnainqureshi.online/services/",
+    "https://hasnainqureshi.online/services/agency-development-support/",
+    "https://hasnainqureshi.online/services/ai-development/",
+    "https://hasnainqureshi.online/services/ai-voice-receptionist/",
+    "https://hasnainqureshi.online/services/n8n-automation/",
+    "https://hasnainqureshi.online/services/rag-chatbot-development/",
+    "https://hasnainqureshi.online/services/whatsapp-automation/",
+    "https://hasnainqureshi.online/services/zapier-automation/",
+    "https://hasnainqureshi.online/insights/headless-wordpress-vs-traditional-wordpress/",
+    "https://hasnainqureshi.online/insights/saas-mvp-scope-template/",
+    "https://hasnainqureshi.online/insights/wordpress-to-nextjs-migration-checklist/",
+    "https://hasnainqureshi.online/tools/redirect-map-checker/",
+    "https://hasnainqureshi.online/insights/ai-agents-for-business/",
+    "https://hasnainqureshi.online/insights/how-much-does-a-website-cost/",
+    "https://hasnainqureshi.online/insights/",
+    "https://hasnainqureshi.online/services/crm-development/"
+  ],
+  "not_in_live_sitemap": [
+    "https://hasnainqureshi.online/apps/wyerme/",
+    "https://hasnainqureshi.online/apps/wyerme/delete-account/",
+    "https://hasnainqureshi.online/apps/wyerme/privacy/",
+    "https://hasnainqureshi.online/apps/wyerme/terms/"
+  ],
+  "local": [
+    {
+      "route": "/",
+      "title": "Hire a Full-Stack Developer | MERN, React & Next.js",
+      "description": "Hire a full-stack React and Next.js developer for UK or US projects. MERN, Node.js, Express, WordPress and AI integrations. Remote from Karachi.",
+      "h1": [
+        "Full-stack React developer for products that ship. I turn ideas into software people can use."
+      ],
+      "main_words": 2482,
+      "missing_alt": [],
+      "missing_image_dimensions": [
+        "https://red-bull-variant-stage.vercel.app/assets/world-sudachi-lime.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/can-summer.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/world-watermelon.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/can-red.webp",
+        "https://velune-beauty-launch.vercel.app/assets/hero-velune.webp"
+      ],
+      "external_images": [
+        "https://red-bull-variant-stage.vercel.app/assets/world-sudachi-lime.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/can-summer.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/world-watermelon.webp",
+        "https://red-bull-variant-stage.vercel.app/assets/can-red.webp",
+        "https://velune-beauty-launch.vercel.app/assets/hero-velune.webp"
+      ],
+      "forms": [
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "contact-form"
+        }
+      ],
+      "incoming_main_pages": 41
+    },
+    {
+      "route": "/project-case-study-1.html",
+      "title": "ChatKnot SaaS Case Study | Full-Stack Development",
+      "description": "ChatKnot case study: a React, Node.js, SQL, Socket.io and Redis live-chat SaaS with visitor tracking, lead analytics and role-based administration.",
+      "h1": [
+        "ChatKnot live-chat SaaS"
+      ],
+      "main_words": 315,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 9
+    },
+    {
+      "route": "/project-case-study-2.html",
+      "title": "Cambridge Research Park Case Study | Next.js Developer",
+      "description": "Cambridge Research Park website case study: responsive Next.js, GraphQL and headless WordPress development for a UK science and technology campus.",
+      "h1": [
+        "Cambridge Research Park"
+      ],
+      "main_words": 393,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 10
+    },
+    {
+      "route": "/project-case-study-3.html",
+      "title": "1540 Broadway Website Case Study | Next.js Developer",
+      "description": "1540 Broadway website case study: a responsive Next.js and WordPress commercial real estate experience for a Midtown Manhattan vertical campus.",
+      "h1": [
+        "The New 1540 Broadway"
+      ],
+      "main_words": 387,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 9
+    },
+    {
+      "route": "/insights/service-marketplace-mvp-checklist/",
+      "title": "Service Marketplace MVP Checklist | Hasnain Qureshi",
+      "description": "Scope one customer request, provider response and operator workflow before commissioning a service marketplace MVP.",
+      "h1": [
+        "Service marketplace MVP checklist"
+      ],
+      "main_words": 764,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 4
+    },
+    {
+      "route": "/insights/jev-ai-vs-chatgpt-claude/",
+      "title": "Jev AI vs ChatGPT & Claude | Hasnain Qureshi",
+      "description": "A practical comparison of Jev AI, ChatGPT and Claude for business: use cases, cost considerations, limits and a calculator.",
+      "h1": [
+        "Jev AI vs ChatGPT and Claude"
+      ],
+      "main_words": 1500,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "jev-calc"
+        }
+      ],
+      "incoming_main_pages": 1
+    },
+    {
+      "route": "/project-case-study-4.html",
+      "title": "AI PR Reviewer Case Study | Hasnain Qureshi",
+      "description": "AI PR Reviewer analyzes GitHub pull requests for security risks, bugs and code quality issues, helping teams address findings before merging to production.",
+      "h1": [
+        "AI PR Reviewer"
+      ],
+      "main_words": 446,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/services/saas-mvp-development/",
+      "title": "MVP Development for London & UK Startups | Hasnain",
+      "description": "SaaS MVP development for London, UK and US startups. Work remotely with Hasnain Qureshi on React, Node.js and product workflows from Karachi.",
+      "h1": [
+        "MVP development for London and UK startups"
+      ],
+      "main_words": 1232,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/services/nextjs-development/",
+      "title": "Next.js Developer for UK & US Teams | Hasnain",
+      "description": "Remote Next.js and headless WordPress developer for London, UK and US teams. See Hasnain Qureshi's Cambridge Research Park and 1540 Broadway work.",
+      "h1": [
+        "Freelance Next.js development for UK and US teams"
+      ],
+      "main_words": 782,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 12
+    },
+    {
+      "route": "/services/commercial-property-websites/",
+      "title": "Commercial Real Estate Website Design | Hasnain",
+      "description": "Commercial real estate website design for London and US teams, backed by Next.js work for Cambridge Research Park and 1540 Broadway.",
+      "h1": [
+        "Commercial property website development."
+      ],
+      "main_words": 1377,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "property-brief-form"
+        }
+      ],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/services/service-marketplace-app-development/",
+      "title": "Service Marketplace App Development | Hasnain Qureshi",
+      "description": "Plan customer requests, provider workflows, admin tools and payments for a focused service marketplace app release.",
+      "h1": [
+        "Service marketplace app development."
+      ],
+      "main_words": 1264,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "marketplace-brief-form"
+        }
+      ],
+      "incoming_main_pages": 6
+    },
+    {
+      "route": "/tools/",
+      "title": "Free Website Tools for Business Owners | Hasnain Qureshi",
+      "description": "Free business tools: plan website changes, clean CSV exports, create mockups, optimize images, estimate costs and check website health. No sign-up.",
+      "h1": [
+        "Free website tools for business owners."
+      ],
+      "main_words": 624,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 9
+    },
+    {
+      "route": "/tools/website-cost-calculator/",
+      "title": "Website Cost Calculator | Hasnain Qureshi",
+      "description": "Estimate a planning budget for a business website. Compare pages, design, CMS, integrations and migration costs. Free, no sign-up.",
+      "h1": [
+        "Website cost calculator: what might it actually cost?"
+      ],
+      "main_words": 1030,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "cost-form"
+        },
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "cost-send-form"
+        }
+      ],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/tools/website-brief-builder/",
+      "title": "Website Brief Builder - Free Project Brief Template",
+      "description": "Plan a website or web app before you talk to a developer. Answer practical questions and get a structured project brief to copy, download or send.",
+      "h1": [
+        "Website brief builder."
+      ],
+      "main_words": 913,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "brief-builder"
+        },
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "brief-send-form"
+        }
+      ],
+      "incoming_main_pages": 13
+    },
+    {
+      "route": "/tools/website-health-check/",
+      "title": "Free Website Speed Test and SEO Check | Hasnain Qureshi",
+      "description": "Run a free website speed test with Google PageSpeed Insights. See Core Web Vitals when available, Lighthouse issues and the fixes to prioritize.",
+      "h1": [
+        "Website speed test. In plain English."
+      ],
+      "main_words": 967,
+      "missing_alt": [],
+      "missing_image_dimensions": [
+        null
+      ],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "health-check-form"
+        },
+        {
+          "action": "https://formspree.io/f/mbdlqydb",
+          "id": "fix-request-form"
+        }
+      ],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/tools/image-optimizer/",
+      "title": "Free Image Compressor & WebP Converter | Hasnain Qureshi",
+      "description": "Compress and resize JPG, PNG and WebP images in your browser. Convert images to WebP, compare file sizes and download a batch. Free, no uploads or sign-up.",
+      "h1": [
+        "Smaller website images. Same attention to detail."
+      ],
+      "main_words": 635,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "optimizer-form"
+        }
+      ],
+      "incoming_main_pages": 2
+    },
+    {
+      "route": "/tools/website-mockup-generator/",
+      "title": "Website & App Mockup Generator | Hasnain Qureshi",
+      "description": "Create browser, phone and tablet mockups. Drag, resize and rotate screenshots, add headings and download PNG or WebP. Free, no uploads or sign-up.",
+      "h1": [
+        "Website & app mockup generator."
+      ],
+      "main_words": 802,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "mockup-form"
+        }
+      ],
+      "incoming_main_pages": 1
+    },
+    {
+      "route": "/tools/website-feedback-tool/",
+      "title": "Free Website Feedback Tool | Hasnain Qureshi",
+      "description": "Annotate website screenshots with numbered notes, arrows and highlights. Set priorities and download an annotated image and redesign brief. Free, no uploads.",
+      "h1": [
+        "Website feedback tool & redesign planner."
+      ],
+      "main_words": 968,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/tools/csv-cleaner/",
+      "title": "Free CSV Cleaner & Import Checker | Hasnain Qureshi",
+      "description": "Clean CSV files, map destination columns and review required fields or conflicting IDs. Download reviewed and unresolved records. Free, local processing.",
+      "h1": [
+        "CSV cleaner & import checker."
+      ],
+      "main_words": 1289,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "csv-form"
+        }
+      ],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/insights/fix-csv-import-errors/",
+      "title": "Fix CSV Import Errors: Contact Example | Hasnain",
+      "description": "Find inconsistent CSV columns, quoted commas, blank rows and duplicate contacts. Follow a reproducible example with source and reviewed downloads.",
+      "h1": [
+        "Fix CSV import errors: a worked contacts example"
+      ],
+      "main_words": 524,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 2
+    },
+    {
+      "route": "/insights/csv-column-mapping/",
+      "title": "Map CSV columns to a destination template | Hasnain Qureshi",
+      "description": "Map source CSV fields to destination headers, mark required fields and export unresolved records with a reusable local recipe.",
+      "h1": [
+        "Map CSV columns to a destination template"
+      ],
+      "main_words": 585,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/insights/website-redesign-brief-example/",
+      "title": "Website Redesign Brief Example | Hasnain Qureshi",
+      "description": "Use an original website redesign brief with annotated examples, priorities, owners and acceptance criteria. Download the brief and edit your own.",
+      "h1": [
+        "Website redesign brief example: scope, feedback and acceptance"
+      ],
+      "main_words": 635,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/insights/commercial-property-website-checklist/",
+      "title": "Commercial Property Website Checklist | Hasnain",
+      "description": "Review availability, floor plans, CMS ownership, enquiry delivery and launch redirects for UK commercial property and US commercial real estate websites.",
+      "h1": [
+        "Commercial property website launch checklist"
+      ],
+      "main_words": 520,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/insights/duplicate-customer-ids-csv/",
+      "title": "Duplicate Customer IDs in CSV | Hasnain Qureshi",
+      "description": "Find duplicate customer IDs without merging conflicting contacts. Download a sample and review records that need a decision.",
+      "h1": [
+        "Duplicate customer IDs in CSV: keep conflicting records"
+      ],
+      "main_words": 515,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 5
+    },
+    {
+      "route": "/insights/hubspot-contacts-csv-preparation/",
+      "title": "Prepare a HubSpot Contacts CSV | Hasnain Qureshi",
+      "description": "Prepare a HubSpot contacts CSV with clear property mapping and identifier checks. Includes a synthetic sample and review checklist.",
+      "h1": [
+        "Prepare a HubSpot contacts CSV: checks before import"
+      ],
+      "main_words": 500,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 2
+    },
+    {
+      "route": "/insights/website-feedback-developer-handoff/",
+      "title": "Give Clear Website Feedback to a Developer | Hasnain",
+      "description": "Turn vague website feedback into reproducible change requests with a screenshot, owner, priority and observable acceptance criteria. Download the template.",
+      "h1": [
+        "How to give website feedback a developer can implement"
+      ],
+      "main_words": 539,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 4
+    },
+    {
+      "route": "/insights/service-marketplace-operator-dashboard/",
+      "title": "Marketplace Operator Dashboard Scope | Hasnain Qureshi",
+      "description": "Define marketplace request queues, provider review, exceptions, role permissions and audit evidence before building an operator dashboard.",
+      "h1": [
+        "Service marketplace operator dashboard: first-release scope"
+      ],
+      "main_words": 483,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 2
+    },
+    {
+      "route": "/services/data-import-integration/",
+      "title": "Custom Data Import & API Integration | Hasnain",
+      "description": "Custom CSV import, AI document processing and API integration for UK and US teams. Scope validation, data mapping, human review and reliable handoff.",
+      "h1": [
+        "Custom Data Import & API Integration Development"
+      ],
+      "main_words": 541,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/privacy/",
+      "title": "Privacy & Usage Analytics | Hasnain Qureshi",
+      "description": "How this portfolio handles local tool files, optional usage analytics and information you choose to send when contacting Hasnain Qureshi.",
+      "h1": [
+        "Privacy and usage analytics"
+      ],
+      "main_words": 245,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 4
+    },
+    {
+      "route": "/services/",
+      "title": "Web & AI Development Services | Hasnain Qureshi",
+      "description": "AI development, RAG chatbots, voice receptionists, WhatsApp, n8n and Zapier automation alongside Next.js, SaaS and website development for UK and US teams.",
+      "h1": [
+        "AI, automation and full-stack development services"
+      ],
+      "main_words": 404,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 14
+    },
+    {
+      "route": "/services/agency-development-support/",
+      "title": "Freelance Next.js Development Support for Agencies",
+      "description": "Next.js and headless WordPress support for UK and US design agencies, covering design handoff, reviews and CMS integration.",
+      "h1": [
+        "Development support for agencies"
+      ],
+      "main_words": 338,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 4
+    },
+    {
+      "route": "/services/ai-development/",
+      "title": "AI App Development Services | Hasnain Qureshi",
+      "description": "Hire a developer for custom AI apps and web integrations using OpenAI, Claude, Gemini, Ollama or Jev AI. Plan a practical AI MVP for your business.",
+      "h1": [
+        "AI app development services"
+      ],
+      "main_words": 490,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 11
+    },
+    {
+      "route": "/services/ai-voice-receptionist/",
+      "title": "AI Voice Receptionist Development | UK & US Businesses",
+      "description": "Custom AI voice receptionist development for call enquiries, appointment requests and human handoff. Scope your business call workflow with Hasnain Qureshi.",
+      "h1": [
+        "AI voice receptionist development"
+      ],
+      "main_words": 444,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/services/n8n-automation/",
+      "title": "n8n Automation & AI Workflows | Hasnain",
+      "description": "Hire an n8n automation developer for business workflows, AI-assisted processing and API integrations. Reviewable automations for UK and US teams.",
+      "h1": [
+        "n8n automation development"
+      ],
+      "main_words": 409,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 9
+    },
+    {
+      "route": "/services/rag-chatbot-development/",
+      "title": "AI Chatbot for Business | RAG Development",
+      "description": "Build a business AI chatbot around approved documents, with source references, access rules and human handoff.",
+      "h1": [
+        "AI chatbot for business"
+      ],
+      "main_words": 403,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/services/whatsapp-automation/",
+      "title": "WhatsApp Automation Developer | Chatbots & CRM Workflows",
+      "description": "WhatsApp automation for enquiries, booking requests, support routing and CRM handoff. Custom business messaging workflows for UK and US teams.",
+      "h1": [
+        "WhatsApp automation development"
+      ],
+      "main_words": 424,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 6
+    },
+    {
+      "route": "/services/zapier-automation/",
+      "title": "Zapier Automation Developer | Business App Integrations",
+      "description": "Zapier workflow development for lead routing, app connections, notifications and reviewed AI steps. Custom automation support for UK and US businesses.",
+      "h1": [
+        "Zapier automation development"
+      ],
+      "main_words": 390,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 6
+    },
+    {
+      "route": "/insights/headless-wordpress-vs-traditional-wordpress/",
+      "title": "Headless vs Traditional WordPress: A Guide",
+      "description": "Compare WordPress and Next.js by editing, preview, integrations and ownership. Includes a practical decision worksheet.",
+      "h1": [
+        "Headless WordPress or a traditional WordPress website?"
+      ],
+      "main_words": 504,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 1
+    },
+    {
+      "route": "/insights/saas-mvp-scope-template/",
+      "title": "SaaS MVP Scope Template | A Filled First-Release Example",
+      "description": "Prepare a SaaS MVP brief with one core workflow, roles, acceptance criteria and exclusions. Download an original blank template and a synthetic filled example.",
+      "h1": [
+        "SaaS MVP scope template with a filled example"
+      ],
+      "main_words": 500,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/insights/wordpress-to-nextjs-migration-checklist/",
+      "title": "WordPress to Next.js Migration Checklist | Content & SEO",
+      "description": "Plan content, editor preview, URLs and launch checks for a WordPress to Next.js migration. Download an original inventory and redirect example.",
+      "h1": [
+        "WordPress to Next.js migration checklist"
+      ],
+      "main_words": 537,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 7
+    },
+    {
+      "route": "/tools/redirect-map-checker/",
+      "title": "Free Redirect Map Checker | CSV URL Review",
+      "description": "Review a CSV redirect map for chains, loops, competing sources and missing old-URL decisions. Free local browser checks with a downloadable review.",
+      "h1": [
+        "Redirect map checker for website migrations"
+      ],
+      "main_words": 416,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [
+        {
+          "action": null,
+          "id": "redirect-review"
+        }
+      ],
+      "incoming_main_pages": 2
+    },
+    {
+      "route": "/insights/ai-agents-for-business/",
+      "title": "AI Agents for Business: A Practical Guide | Hasnain Qureshi",
+      "description": "Understand when a business AI agent helps, what it should access, where people approve actions and how to test failures before launch.",
+      "h1": [
+        "AI agents for business: a practical guide"
+      ],
+      "main_words": 428,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 1
+    },
+    {
+      "route": "/insights/how-much-does-a-website-cost/",
+      "title": "How Much Does a Website Cost? | Calculator & Guide",
+      "description": "Learn what affects a website project budget: pages, design, CMS, integrations, content, migration and ongoing costs. Use a free planning calculator.",
+      "h1": [
+        "How much does a website cost?"
+      ],
+      "main_words": 455,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 1
+    },
+    {
+      "route": "/insights/",
+      "title": "Development Guides & Insights | Hasnain Qureshi",
+      "description": "Original CSV import examples, website redesign briefs, property launch checklists and marketplace workflows, plus development insights by Hasnain Qureshi.",
+      "h1": [
+        "Business workflow guides and development insights"
+      ],
+      "main_words": 1442,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 16
+    },
+    {
+      "route": "/services/crm-development/",
+      "title": "Custom CRM Development for UK Teams | Hasnain Qureshi",
+      "description": "Custom CRM development for London, UK and US teams. Lead pipelines, dashboards, roles and workflow automation. Work remotely with Hasnain in Karachi.",
+      "h1": [
+        "Custom CRM development for your sales and operations"
+      ],
+      "main_words": 794,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/apps/wyerme/privacy/",
+      "title": "Privacy Policy | Wyerme by Appwero",
+      "description": "Wyerme privacy policy: photos, Google sign-in, try-on records, purchases, ads, service providers, retention and account deletion.",
+      "h1": [
+        "Privacy Policy"
+      ],
+      "main_words": 1155,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/apps/wyerme/terms/",
+      "title": "Terms of Service | Wyerme by Appwero",
+      "description": "Read the Wyerme Terms of Service covering eligibility, acceptable use, try-on packs, subscriptions, payments and contact details.",
+      "h1": [
+        "Terms of Service"
+      ],
+      "main_words": 847,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/apps/wyerme/delete-account/",
+      "title": "Delete your Wyerme account | Wyerme by Appwero",
+      "description": "Request deletion of your Wyerme account and data by email. See what is deleted, what is retained and how to cancel a subscription.",
+      "h1": [
+        "Delete your Wyerme account"
+      ],
+      "main_words": 257,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    },
+    {
+      "route": "/apps/wyerme/",
+      "title": "Wyerme App | Wyerme by Appwero",
+      "description": "Wyerme is an AI virtual try-on app by Appwero. Find the app privacy policy, terms of service, account deletion instructions and support.",
+      "h1": [
+        "Try on a look with Wyerme."
+      ],
+      "main_words": 154,
+      "missing_alt": [],
+      "missing_image_dimensions": [],
+      "external_images": [],
+      "forms": [],
+      "incoming_main_pages": 3
+    }
+  ],
+  "live": [
+    {
+      "url": "https://hasnainqureshi.online/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "22935",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline",
+        "Content-Length": "63526",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"9a7c99093135d65586afde2f518e1b12\"",
+        "Last-Modified": "Thu, 17 Dec 2026 10:10:02 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::8r8qc-1797525138328-89f9a36b05bc",
+        "Connection": "close"
+      },
+      "seconds": 0.25,
+      "title": "Hire a Full-Stack Developer | MERN, React & Next.js",
+      "canonical": [
+        "https://hasnainqureshi.online/"
+      ],
+      "h1": [
+        "Full-stack React developer for products that ship. I turn ideas into software people can use."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/project-case-study-1.html",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/project-case-study-1.html",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"project-case-study-1.html\"",
+        "Content-Length": "11135",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"0a7db39f3e01ccc2aed70a963e0ba77f\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::pfwwr-1797525138360-d6ef79b2ef21",
+        "Connection": "close"
+      },
+      "seconds": 0.51,
+      "title": "ChatKnot SaaS Case Study | Full-Stack Development",
+      "canonical": [
+        "https://hasnainqureshi.online/project-case-study-1.html"
+      ],
+      "h1": [
+        "ChatKnot live-chat SaaS"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/project-case-study-2.html",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/project-case-study-2.html",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "14750",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"project-case-study-2.html\"",
+        "Content-Length": "12040",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"347b1ad9988dbeca3867424cb916653d\"",
+        "Last-Modified": "Thu, 17 Dec 2026 12:26:27 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::z7rp2-1797525138388-12cc9f6d42cf",
+        "Connection": "close"
+      },
+      "seconds": 0.25,
+      "title": "Cambridge Research Park Case Study | Next.js Developer",
+      "canonical": [
+        "https://hasnainqureshi.online/project-case-study-2.html"
+      ],
+      "h1": [
+        "Cambridge Research Park"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/project-case-study-3.html",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/project-case-study-3.html",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "173905",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"project-case-study-3.html\"",
+        "Content-Length": "12062",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"c25873a79b1c31a9a6ad6ba7c7e2c460\"",
+        "Last-Modified": "Tue, 15 Dec 2026 16:13:52 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::n6547-1797525138588-5e42bcd2ac17",
+        "Connection": "close"
+      },
+      "seconds": 0.51,
+      "title": "1540 Broadway Website Case Study | Next.js Developer",
+      "canonical": [
+        "https://hasnainqureshi.online/project-case-study-3.html"
+      ],
+      "h1": [
+        "The New 1540 Broadway"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/service-marketplace-mvp-checklist/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/service-marketplace-mvp-checklist/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"service-marketplace-mvp-checklist\"",
+        "Content-Length": "15942",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"382779945827f622d887d567276b7541\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::thwqr-1797525138410-52b389c8fb59",
+        "Connection": "close"
+      },
+      "seconds": 0.55,
+      "title": "Service Marketplace MVP Checklist | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/service-marketplace-mvp-checklist/"
+      ],
+      "h1": [
+        "Service marketplace MVP checklist"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/jev-ai-vs-chatgpt-claude/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/jev-ai-vs-chatgpt-claude/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"jev-ai-vs-chatgpt-claude\"",
+        "Content-Length": "25983",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"15602a298b717395174feec2a493e6b3\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::pfwwr-1797525138457-94f90741cbd0",
+        "Connection": "close"
+      },
+      "seconds": 0.59,
+      "title": "Jev AI vs ChatGPT & Claude | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/jev-ai-vs-chatgpt-claude/"
+      ],
+      "h1": [
+        "Jev AI vs ChatGPT and Claude"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/project-case-study-4.html",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/project-case-study-4.html",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"project-case-study-4.html\"",
+        "Content-Length": "11771",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"8288bb383db8b89bb9663f854bbb5845\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::bnmg8-1797525138447-50475cae77de",
+        "Connection": "close"
+      },
+      "seconds": 0.5,
+      "title": "AI PR Reviewer Case Study | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/project-case-study-4.html"
+      ],
+      "h1": [
+        "AI PR Reviewer"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/saas-mvp-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/saas-mvp-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"saas-mvp-development\"",
+        "Content-Length": "15568",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"10cd9cd312aaaea2b6a4870cb84f81d0\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::67k9s-1797525138445-41200fb62c83",
+        "Connection": "close"
+      },
+      "seconds": 0.47,
+      "title": "SaaS MVP Developer | React & Node.js | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/services/saas-mvp-development/"
+      ],
+      "h1": [
+        "SaaS MVP development with React and Node.js"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/nextjs-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/nextjs-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "309565",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"nextjs-development\"",
+        "Content-Length": "16870",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"6fe9e5448361fc86d74049f8e457f156\"",
+        "Last-Modified": "Mon, 14 Dec 2026 02:32:52 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::nhm8l-1797525138666-a2ab2f7cd00f",
+        "Connection": "close"
+      },
+      "seconds": 0.25,
+      "title": "Next.js Developer for UK & US Teams | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/services/nextjs-development/"
+      ],
+      "h1": [
+        "Freelance Next.js development for UK and US teams"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/commercial-property-websites/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/commercial-property-websites/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "806819",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"commercial-property-websites\"",
+        "Content-Length": "26702",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:18 GMT",
+        "Etag": "\"83fdca6a85f5252e0f19db9a35f35bcb\"",
+        "Last-Modified": "Tue, 08 Dec 2026 08:25:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::l9rtw-1797525138722-023f748ac3ff",
+        "Connection": "close"
+      },
+      "seconds": 0.23,
+      "title": "Commercial Real Estate Website Design | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/services/commercial-property-websites/"
+      ],
+      "h1": [
+        "Commercial property website development."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/service-marketplace-app-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/service-marketplace-app-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"service-marketplace-app-development\"",
+        "Content-Length": "24674",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"764b693444d6e2c0fda3e1e0a2cd3ab4\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::nzccr-1797525139283-013cccfb87d6",
+        "Connection": "close"
+      },
+      "seconds": 0.92,
+      "title": "Service Marketplace App Development | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/services/service-marketplace-app-development/"
+      ],
+      "h1": [
+        "Service marketplace app development."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "679914",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"tools\"",
+        "Content-Length": "16155",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"c32d533e617f19c75db0885dbe9c5673\"",
+        "Last-Modified": "Wed, 09 Dec 2026 19:40:24 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::hmj7z-1797525139414-68130222c951",
+        "Connection": "close"
+      },
+      "seconds": 0.8,
+      "title": "Free Website Tools for Business Owners | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/"
+      ],
+      "h1": [
+        "Free website tools for business owners."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/website-cost-calculator/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/website-cost-calculator/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-cost-calculator\"",
+        "Content-Length": "23884",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"d3c7546eaac083bd9200d8d833fb4bee\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::wz4gt-1797525140764-dfbd710d3d87",
+        "Connection": "close"
+      },
+      "seconds": 2.26,
+      "title": "Website Cost Calculator | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/website-cost-calculator/"
+      ],
+      "h1": [
+        "Website cost calculator: what might it actually cost?"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/website-brief-builder/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/website-brief-builder/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-brief-builder\"",
+        "Content-Length": "25717",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"41edf2f9f38148eb0ec9936908d0c907\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::wz4gt-1797525139199-19036386aaf4",
+        "Connection": "close"
+      },
+      "seconds": 0.61,
+      "title": "Website Brief Builder - Free Project Brief Template",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/website-brief-builder/"
+      ],
+      "h1": [
+        "Website brief builder."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/website-health-check/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/website-health-check/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "679727",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-health-check\"",
+        "Content-Length": "22603",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"186d45439fd52d54affa543d888079cb\"",
+        "Last-Modified": "Wed, 09 Dec 2026 19:43:31 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::gh5vd-1797525139232-3df64f9aaa2f",
+        "Connection": "close"
+      },
+      "seconds": 0.42,
+      "title": "Free Website Speed Test and SEO Check | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/website-health-check/"
+      ],
+      "h1": [
+        "Website speed test. In plain English."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/image-optimizer/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/image-optimizer/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "810861",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"image-optimizer\"",
+        "Content-Length": "15039",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"0e6398606877a59da3028771c0fa8956\"",
+        "Last-Modified": "Tue, 08 Dec 2026 07:17:57 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::rhp89-1797525139234-11096a0ebfc9",
+        "Connection": "close"
+      },
+      "seconds": 0.31,
+      "title": "Free Image Compressor & WebP Converter | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/image-optimizer/"
+      ],
+      "h1": [
+        "Smaller website images. Same attention to detail."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/website-mockup-generator/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/website-mockup-generator/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "77857",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-mockup-generator\"",
+        "Content-Length": "19632",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"6c877aa27e97e0340b1345b9a4506525\"",
+        "Last-Modified": "Wed, 16 Dec 2026 18:54:41 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::rl8hv-1797525139416-ed30336b1db1",
+        "Connection": "close"
+      },
+      "seconds": 0.55,
+      "title": "Website & App Mockup Generator | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/website-mockup-generator/"
+      ],
+      "h1": [
+        "Website & app mockup generator."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/website-feedback-tool/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/website-feedback-tool/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-feedback-tool\"",
+        "Content-Length": "22816",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"237a32ad4b1c8ab94f123f88a1c1fae6\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::5g5k8-1797525139248-23d9b70deb9d",
+        "Connection": "close"
+      },
+      "seconds": 0.53,
+      "title": "Free Website Feedback Tool | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/website-feedback-tool/"
+      ],
+      "h1": [
+        "Website feedback tool & redesign planner."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/csv-cleaner/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/csv-cleaner/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"csv-cleaner\"",
+        "Content-Length": "25823",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"5a0f4b08854ef06624cdcae0c20c5f05\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::l4g2d-1797525139551-8321eb646ccb",
+        "Connection": "close"
+      },
+      "seconds": 0.52,
+      "title": "Free CSV Cleaner & Import Checker | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/csv-cleaner/"
+      ],
+      "h1": [
+        "CSV cleaner & import checker."
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/fix-csv-import-errors/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/fix-csv-import-errors/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"fix-csv-import-errors\"",
+        "Content-Length": "11351",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"e3148afb2cb88ad030f48b970cd0777c\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::jkbx6-1797525139550-6540a4dbf215",
+        "Connection": "close"
+      },
+      "seconds": 0.47,
+      "title": "Fix CSV Import Errors: Contact Example | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/fix-csv-import-errors/"
+      ],
+      "h1": [
+        "Fix CSV import errors: a worked contacts example"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/csv-column-mapping/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/csv-column-mapping/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"csv-column-mapping\"",
+        "Content-Length": "12089",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Etag": "\"74152fabe68d43fcb8565aba964abb49\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:19 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::w4fjj-1797525139710-e493e9e9f162",
+        "Connection": "close"
+      },
+      "seconds": 0.48,
+      "title": "Map CSV columns to a destination template | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/csv-column-mapping/"
+      ],
+      "h1": [
+        "Map CSV columns to a destination template"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/website-redesign-brief-example/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/website-redesign-brief-example/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-redesign-brief-example\"",
+        "Content-Length": "12901",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"b0ad04bc2030b1a782cf48b1d30c302a\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::ctd5m-1797525139818-23848b0a9032",
+        "Connection": "close"
+      },
+      "seconds": 0.55,
+      "title": "Website Redesign Brief Example | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/website-redesign-brief-example/"
+      ],
+      "h1": [
+        "Website redesign brief example: scope, feedback and acceptance"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/commercial-property-website-checklist/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/commercial-property-website-checklist/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"commercial-property-website-checklist\"",
+        "Content-Length": "11709",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"7822c99dc4c34cd8db423569fbeb1aaf\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::rl8hv-1797525140101-4f794ac6d155",
+        "Connection": "close"
+      },
+      "seconds": 0.8,
+      "title": "Commercial Property Website Checklist | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/commercial-property-website-checklist/"
+      ],
+      "h1": [
+        "Commercial property website launch checklist"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/duplicate-customer-ids-csv/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/duplicate-customer-ids-csv/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"duplicate-customer-ids-csv\"",
+        "Content-Length": "11209",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"d1c5bb1bb6ec31bcdaaa2690480498eb\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::2fg4p-1797525139949-76005e6efdf3",
+        "Connection": "close"
+      },
+      "seconds": 0.53,
+      "title": "Duplicate Customer IDs in CSV | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/duplicate-customer-ids-csv/"
+      ],
+      "h1": [
+        "Duplicate customer IDs in CSV: keep conflicting records"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/hubspot-contacts-csv-preparation/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/hubspot-contacts-csv-preparation/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"hubspot-contacts-csv-preparation\"",
+        "Content-Length": "11406",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"5b8752292451d4f4cac59c2ca6b92389\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::csrkz-1797525139936-9d37b1612f6f",
+        "Connection": "close"
+      },
+      "seconds": 0.44,
+      "title": "Prepare a HubSpot Contacts CSV | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/hubspot-contacts-csv-preparation/"
+      ],
+      "h1": [
+        "Prepare a HubSpot contacts CSV: checks before import"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/website-feedback-developer-handoff/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/website-feedback-developer-handoff/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"website-feedback-developer-handoff\"",
+        "Content-Length": "11765",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"702fa587dc585889641afbf2632e7c76\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::l9rtw-1797525140051-51e2dd993f74",
+        "Connection": "close"
+      },
+      "seconds": 0.49,
+      "title": "Give Clear Website Feedback to a Developer | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/website-feedback-developer-handoff/"
+      ],
+      "h1": [
+        "How to give website feedback a developer can implement"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/service-marketplace-operator-dashboard/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/service-marketplace-operator-dashboard/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"service-marketplace-operator-dashboard\"",
+        "Content-Length": "11296",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"5bb2e3551f04242a6750325078a35051\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::ls8c8-1797525140045-c8e847db1fae",
+        "Connection": "close"
+      },
+      "seconds": 0.47,
+      "title": "Marketplace Operator Dashboard Scope | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/service-marketplace-operator-dashboard/"
+      ],
+      "h1": [
+        "Service marketplace operator dashboard: first-release scope"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/data-import-integration/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/data-import-integration/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"data-import-integration\"",
+        "Content-Length": "11417",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"50520af54d27f5ffda5572b281fecfac\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::dlqt6-1797525140186-efc353bab9ea",
+        "Connection": "close"
+      },
+      "seconds": 0.45,
+      "title": "Custom Data Import & API Integration | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/services/data-import-integration/"
+      ],
+      "h1": [
+        "Custom Data Import & API Integration Development"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/privacy/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/privacy/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"privacy\"",
+        "Content-Length": "6240",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"1b92a312e7f90c0d3fef71dfefaf212b\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::rhtkr-1797525140326-4296ce9c64d7",
+        "Connection": "close"
+      },
+      "seconds": 0.48,
+      "title": "Privacy & Usage Analytics | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/privacy/"
+      ],
+      "h1": [
+        "Privacy and usage analytics"
+      ],
+      "robots": [
+        "index, follow"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"services\"",
+        "Content-Length": "12153",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"5b49822c50c92c5a45dd2d932642e2ce\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::gwx6j-1797525140409-759ab80263d0",
+        "Connection": "close"
+      },
+      "seconds": 0.49,
+      "title": "Web & AI Development Services | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/services/"
+      ],
+      "h1": [
+        "AI, automation and full-stack development services"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/agency-development-support/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/agency-development-support/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"agency-development-support\"",
+        "Content-Length": "11300",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"925803e3f631c5dffaf4af1dc7e164e7\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::xsdrp-1797525140636-6195435bbf24",
+        "Connection": "close"
+      },
+      "seconds": 0.75,
+      "title": "Freelance Next.js Development Support for Agencies",
+      "canonical": [
+        "https://hasnainqureshi.online/services/agency-development-support/"
+      ],
+      "h1": [
+        "Development support for agencies"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/ai-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/ai-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"ai-development\"",
+        "Content-Length": "12047",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"9a707abadfd9d24b37f4ad7f639deed1\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::tqw9h-1797525140556-98170b689a3c",
+        "Connection": "close"
+      },
+      "seconds": 0.62,
+      "title": "AI App Development Services | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/services/ai-development/"
+      ],
+      "h1": [
+        "AI app development services"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/ai-voice-receptionist/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/ai-voice-receptionist/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"ai-voice-receptionist\"",
+        "Content-Length": "11883",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"8cebd74b9bfade0b35b3c12f24c88862\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::6xbg4-1797525140701-f8e43a2401e2",
+        "Connection": "close"
+      },
+      "seconds": 0.75,
+      "title": "AI Voice Receptionist Development | UK & US Businesses",
+      "canonical": [
+        "https://hasnainqureshi.online/services/ai-voice-receptionist/"
+      ],
+      "h1": [
+        "AI voice receptionist development"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/n8n-automation/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/n8n-automation/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"n8n-automation\"",
+        "Content-Length": "11519",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"47d9b541f97cbbb48df58f20eb68fb94\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::f286s-1797525140725-f94b9d3e298d",
+        "Connection": "close"
+      },
+      "seconds": 0.59,
+      "title": "n8n Automation & AI Workflows | Hasnain",
+      "canonical": [
+        "https://hasnainqureshi.online/services/n8n-automation/"
+      ],
+      "h1": [
+        "n8n automation development"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/rag-chatbot-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/rag-chatbot-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "803183",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"rag-chatbot-development\"",
+        "Content-Length": "11421",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"ea51d64a7b556b46908ca5260ebbb1d3\"",
+        "Last-Modified": "Tue, 08 Dec 2026 09:25:57 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::8r8qc-1797525140680-737e450bcbc7",
+        "Connection": "close"
+      },
+      "seconds": 0.2,
+      "title": "AI Chatbot for Business | RAG Development",
+      "canonical": [
+        "https://hasnainqureshi.online/services/rag-chatbot-development/"
+      ],
+      "h1": [
+        "AI chatbot for business"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/whatsapp-automation/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/whatsapp-automation/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"whatsapp-automation\"",
+        "Content-Length": "11726",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"e2fcd42027c1fc04a58dc6c1d7604dac\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::qltfm-1797525140792-ca346c41f5df",
+        "Connection": "close"
+      },
+      "seconds": 0.48,
+      "title": "WhatsApp Automation Developer | Chatbots & CRM Workflows",
+      "canonical": [
+        "https://hasnainqureshi.online/services/whatsapp-automation/"
+      ],
+      "h1": [
+        "WhatsApp automation development"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/zapier-automation/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/zapier-automation/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "82764",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"zapier-automation\"",
+        "Content-Length": "11425",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:20 GMT",
+        "Etag": "\"7dc1bc7beeb97e7e38a518d2e7a743b1\"",
+        "Last-Modified": "Wed, 16 Dec 2026 17:32:56 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::ws7th-1797525140878-e23b2ae5731e",
+        "Connection": "close"
+      },
+      "seconds": 0.22,
+      "title": "Zapier Automation Developer | Business App Integrations",
+      "canonical": [
+        "https://hasnainqureshi.online/services/zapier-automation/"
+      ],
+      "h1": [
+        "Zapier automation development"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/headless-wordpress-vs-traditional-wordpress/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/headless-wordpress-vs-traditional-wordpress/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"headless-wordpress-vs-traditional-wordpress\"",
+        "Content-Length": "12975",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"d5accf740b65fd2dc9ac4fb4bc3e60d3\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::ld7wn-1797525140909-f1b4516e1083",
+        "Connection": "close"
+      },
+      "seconds": 0.52,
+      "title": "Headless vs Traditional WordPress: A Guide",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/headless-wordpress-vs-traditional-wordpress/"
+      ],
+      "h1": [
+        "Headless WordPress or a traditional WordPress website?"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/saas-mvp-scope-template/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/saas-mvp-scope-template/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"saas-mvp-scope-template\"",
+        "Content-Length": "12713",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"814416379552c046e94bd661553cdca2\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::6xbg4-1797525141155-8d735945d3b7",
+        "Connection": "close"
+      },
+      "seconds": 0.53,
+      "title": "SaaS MVP Scope Template | A Filled First-Release Example",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/saas-mvp-scope-template/"
+      ],
+      "h1": [
+        "SaaS MVP scope template with a filled example"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/wordpress-to-nextjs-migration-checklist/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/wordpress-to-nextjs-migration-checklist/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"wordpress-to-nextjs-migration-checklist\"",
+        "Content-Length": "13493",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"77b50b2d64385b523e401b11609fd947\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::9786v-1797525141172-49c4e155a047",
+        "Connection": "close"
+      },
+      "seconds": 0.47,
+      "title": "WordPress to Next.js Migration Checklist | Content & SEO",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/wordpress-to-nextjs-migration-checklist/"
+      ],
+      "h1": [
+        "WordPress to Next.js migration checklist"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/tools/redirect-map-checker/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/tools/redirect-map-checker/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"redirect-map-checker\"",
+        "Content-Length": "12596",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"c02918f4988ffa51f1e551a4f7775420\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::gh5vd-1797525141304-7910c037b3c7",
+        "Connection": "close"
+      },
+      "seconds": 0.58,
+      "title": "Free Redirect Map Checker | CSV URL Review",
+      "canonical": [
+        "https://hasnainqureshi.online/tools/redirect-map-checker/"
+      ],
+      "h1": [
+        "Redirect map checker for website migrations"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/ai-agents-for-business/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/ai-agents-for-business/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"ai-agents-for-business\"",
+        "Content-Length": "11439",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"e5d2ee85e9397412b51303f6e672b63e\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::jrzv6-1797525141313-701b5ed729c4",
+        "Connection": "close"
+      },
+      "seconds": 0.5,
+      "title": "AI Agents for Business: A Practical Guide | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/ai-agents-for-business/"
+      ],
+      "h1": [
+        "AI agents for business: a practical guide"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/how-much-does-a-website-cost/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/how-much-does-a-website-cost/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"how-much-does-a-website-cost\"",
+        "Content-Length": "11725",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"04ebdf29ee0a1f5cade987238b846317\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::8r8qc-1797525141326-3a70b86eaa48",
+        "Connection": "close"
+      },
+      "seconds": 0.55,
+      "title": "How Much Does a Website Cost? | Calculator & Guide",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/how-much-does-a-website-cost/"
+      ],
+      "h1": [
+        "How much does a website cost?"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/insights/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/insights/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"insights\"",
+        "Content-Length": "31231",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"df4481da421429bf9c26231424b07066\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::cmbpk-1797525141364-da20a0aff822",
+        "Connection": "close"
+      },
+      "seconds": 0.56,
+      "title": "Development Guides & Insights | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/insights/"
+      ],
+      "h1": [
+        "Business workflow guides and development insights"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/crm-development/",
+      "status": 200,
+      "final_url": "https://hasnainqureshi.online/services/crm-development/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline; filename=\"crm-development\"",
+        "Content-Length": "13638",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Etag": "\"ea3acf64b229d8d5a48ed58ed296b12c\"",
+        "Last-Modified": "Thu, 17 Dec 2026 16:32:21 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "bom1::p44k5-1797525141371-3d616124793b",
+        "Connection": "close"
+      },
+      "seconds": 0.52,
+      "title": "Custom CRM Development for UK Teams | Hasnain Qureshi",
+      "canonical": [
+        "https://hasnainqureshi.online/services/crm-development/"
+      ],
+      "h1": [
+        "Custom CRM development for your sales and operations"
+      ],
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ]
+    },
+    {
+      "url": "https://hasnainqureshi.online/apps/wyerme/privacy/",
+      "status": 404,
+      "location": null,
+      "error": "HTTP Error 404: Not Found",
+      "title": null,
+      "canonical": [],
+      "h1": [],
+      "robots": []
+    },
+    {
+      "url": "https://hasnainqureshi.online/apps/wyerme/terms/",
+      "status": 404,
+      "location": null,
+      "error": "HTTP Error 404: Not Found",
+      "title": null,
+      "canonical": [],
+      "h1": [],
+      "robots": []
+    },
+    {
+      "url": "https://hasnainqureshi.online/apps/wyerme/delete-account/",
+      "status": 404,
+      "location": null,
+      "error": "HTTP Error 404: Not Found",
+      "title": null,
+      "canonical": [],
+      "h1": [],
+      "robots": []
+    },
+    {
+      "url": "https://hasnainqureshi.online/apps/wyerme/",
+      "status": 404,
+      "location": null,
+      "error": "HTTP Error 404: Not Found",
+      "title": null,
+      "canonical": [],
+      "h1": [],
+      "robots": []
+    }
+  ],
+  "variants": [
+    {
+      "url": "https://hasnainqureshi.online/index.html",
+      "status": 308,
+      "location": "/",
+      "error": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/nextjs-development",
+      "status": 308,
+      "location": "/services/nextjs-development/",
+      "error": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://hasnainqureshi.online/services/nextjs-development/index.html",
+      "status": 308,
+      "location": "/services/nextjs-development/",
+      "error": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://www.hasnainqureshi.online/",
+      "status": 200,
+      "final_url": "https://www.hasnainqureshi.online/",
+      "headers": {
+        "Accept-Ranges": "bytes",
+        "Access-Control-Allow-Origin": "*",
+        "Age": "22939",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Disposition": "inline",
+        "Content-Length": "63526",
+        "Content-Type": "text/html; charset=utf-8",
+        "Date": "Thu, 17 Dec 2026 16:32:22 GMT",
+        "Etag": "\"9a7c99093135d65586afde2f518e1b12\"",
+        "Last-Modified": "Thu, 17 Dec 2026 10:10:02 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Vercel-Cache": "HIT",
+        "X-Vercel-Id": "bom1::z7rp2-1797525142062-fdd4a6af01ce",
+        "Connection": "close"
+      },
+      "seconds": 0.36
+    },
+    {
+      "url": "http://hasnainqureshi.online/",
+      "status": 308,
+      "location": "https://hasnainqureshi.online/",
+      "error": "HTTP Error 308: Permanent Redirect"
+    },
+    {
+      "url": "https://hasnainqureshi.online/missing-seo-audit-20261217",
+      "status": 404,
+      "location": null,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "robots": {
+    "url": "https://hasnainqureshi.online/robots.txt",
+    "status": 200,
+    "final_url": "https://hasnainqureshi.online/robots.txt",
+    "headers": {
+      "Accept-Ranges": "bytes",
+      "Access-Control-Allow-Origin": "*",
+      "Age": "0",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Disposition": "inline; filename=\"robots.txt\"",
+      "Content-Length": "165",
+      "Content-Type": "text/plain; charset=utf-8",
+      "Date": "Thu, 17 Dec 2026 16:32:23 GMT",
+      "Etag": "\"9742c0cae060fe2c71817105d34a78bd\"",
+      "Last-Modified": "Thu, 17 Dec 2026 16:32:23 GMT",
+      "Server": "Vercel",
+      "Strict-Transport-Security": "max-age=63072000",
+      "X-Vercel-Cache": "MISS",
+      "X-Vercel-Id": "bom1::mfm5c-1797525143433-0e9c5c9eb95b",
+      "Connection": "close"
+    },
+    "seconds": 0.5,
+    "body": "# Public portfolio crawl policy\nUser-agent: *\nAllow: /\nDisallow: /node_modules/\nDisallow: /.git/\nDisallow: /api/\n\nSitemap: https://hasnainqureshi.online/sitemap.xml\n"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-17",
+  "base": "https://hasnainqureshi.online",
+  "pages": [
+    {
+      "width": 375,
+      "path": "/",
+      "status": 200,
+      "overflow": false,
+      "h1": "24px",
+      "resources": [
+        {
+          "url": "https://hasnainqureshi.online/asset/husnain-cutout-cropped-640.webp",
+          "bytes": 31212,
+          "ms": 1073
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/ai-pr-reviewer-640.webp",
+          "bytes": 11950,
+          "ms": 537
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-hero-640.webp",
+          "bytes": 37636,
+          "ms": 590
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/chatknot-1-640.webp",
+          "bytes": 12978,
+          "ms": 600
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-community-640.webp",
+          "bytes": 31114,
+          "ms": 564
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-page-640.webp",
+          "bytes": 110270,
+          "ms": 667
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-hero-640.webp",
+          "bytes": 22350,
+          "ms": 647
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-exterior-640.webp",
+          "bytes": 48088,
+          "ms": 640
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-people-640.webp",
+          "bytes": 22982,
+          "ms": 558
+        }
+      ],
+      "navMs": 5083,
+      "headerContactVisible": true
+    },
+    {
+      "width": 375,
+      "path": "/services/",
+      "status": 200,
+      "overflow": false,
+      "h1": "24px",
+      "resources": [],
+      "navMs": 736,
+      "headerContactVisible": true
+    },
+    {
+      "width": 375,
+      "path": "/services/saas-mvp-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "24px",
+      "resources": [],
+      "navMs": 281,
+      "headerContactVisible": true
+    },
+    {
+      "width": 375,
+      "path": "/services/service-marketplace-app-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "24px",
+      "resources": [
+        {
+          "url": "https://hasnainqureshi.online/asset/vurks-app-1.webp",
+          "bytes": 395942,
+          "ms": 515
+        }
+      ],
+      "navMs": 571,
+      "headerContactVisible": true
+    },
+    {
+      "width": 375,
+      "path": "/services/nextjs-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "24px",
+      "resources": [],
+      "navMs": 261,
+      "headerContactVisible": true
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "status": 200,
+      "overflow": false,
+      "h1": "48px",
+      "resources": [
+        {
+          "url": "https://hasnainqureshi.online/asset/ai-pr-reviewer-640.webp",
+          "bytes": 11950,
+          "ms": 286
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/chatknot-1-640.webp",
+          "bytes": 12978,
+          "ms": 276
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-hero-640.webp",
+          "bytes": 37636,
+          "ms": 273
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-community-640.webp",
+          "bytes": 31114,
+          "ms": 280
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/cambridge-showcase-page-640.webp",
+          "bytes": 110270,
+          "ms": 315
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-hero-640.webp",
+          "bytes": 22350,
+          "ms": 346
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-exterior-640.webp",
+          "bytes": 48088,
+          "ms": 330
+        },
+        {
+          "url": "https://hasnainqureshi.online/asset/broadway-showcase-people-640.webp",
+          "bytes": 22982,
+          "ms": 348
+        },
+        {
+          "url": "https://velune-beauty-launch.vercel.app/assets/hero-velune.webp",
+          "bytes": 0,
+          "ms": 1409
+        }
+      ],
+      "navMs": 663,
+      "headerContactVisible": true
+    },
+    {
+      "width": 1440,
+      "path": "/services/",
+      "status": 200,
+      "overflow": false,
+      "h1": "48px",
+      "resources": [],
+      "navMs": 253,
+      "headerContactVisible": true
+    },
+    {
+      "width": 1440,
+      "path": "/services/saas-mvp-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "48px",
+      "resources": [],
+      "navMs": 247,
+      "headerContactVisible": true
+    },
+    {
+      "width": 1440,
+      "path": "/services/service-marketplace-app-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "48px",
+      "resources": [
+        {
+          "url": "https://hasnainqureshi.online/asset/vurks-app-1.webp",
+          "bytes": 395942,
+          "ms": 455
+        }
+      ],
+      "navMs": 548,
+      "headerContactVisible": true
+    },
+    {
+      "width": 1440,
+      "path": "/services/nextjs-development/",
+      "status": 200,
+      "overflow": false,
+      "h1": "48px",
+      "resources": [],
+      "navMs": 457,
+      "headerContactVisible": true
+    }
+  ],
+  "forms": [
+    {
+      "simulated_status": 503,
+      "status_text": "The form could not send. Email husnainqureshi134@gmail.com directly.",
+      "message_preserved": true,
+      "lead_events": 0
+    },
+    {
+      "simulated_status": 200,
+      "status_text": "Thanks - your message is on its way. I will reply personally.",
+      "message_preserved": false,
+      "lead_events": 1
+    }
+  ],
+  "limits": [
+    "Browser timings are one unthrottled lab observation, not Core Web Vitals field data.",
+    "Third-party chat and analytics scripts blocked. Contact POST responses stubbed; inbox delivery not verified."
+  ],
+  "javascript_errors": [],
+  "no_javascript": {
+    "h1_visible": true,
+    "contact_visible": true
+  }
+}
