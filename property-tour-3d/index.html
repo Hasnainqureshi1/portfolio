@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#18221f">
+  <title>Property A | Photographic panorama demo</title>
+  <link rel="stylesheet" href="./panorama.css">
+  <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+  <main id="tour">
+    <div id="viewer" tabindex="0" aria-label="Panoramic room view. Drag to look around. Arrow keys turn, plus and minus zoom."></div>
+    <header>
+      <div><span class="eyebrow">PROPERTY A / VIRTUAL VISIT</span><h1 id="room-title">Living area</h1></div>
+      <span class="badge">AI-generated panorama concept</span>
+      <nav aria-label="Tour tools"><button id="references">Original photos</button><button id="help">Help</button><button id="fullscreen">Fullscreen</button></nav>
+    </header>
+    <button id="hotspot" class="hotspot" hidden><span aria-hidden="true">↗</span><span id="hotspot-label">Explore bedroom</span></button>
+    <div id="load-panel" role="status">Opening living area…</div>
+    <button id="retry" hidden>Retry panorama</button>
+    <footer>
+      <div class="room-tabs" aria-label="Choose room">
+        <button data-room="living" aria-pressed="true"><img src="./assets/reference/living-15.jpeg" alt=""><span>01 <strong>Living area</strong></span></button>
+        <button data-room="bedroom" aria-pressed="false"><img src="./assets/reference/bedroom-22.jpeg" alt=""><span>02 <strong>Bedroom</strong></span></button>
+      </div>
+      <div class="view-controls" aria-label="View controls">
+        <button id="left" aria-label="Look left">←</button><button id="right" aria-label="Look right">→</button>
+        <button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-in" aria-label="Zoom in">+</button>
+        <button id="reset">Reset view</button>
+      </div>
+      <p>Drag to look · Scroll or pinch to zoom · Select a marker to change rooms</p>
+      <p class="disclaimer">Based on listing photos. Missing views and room connections are generated; this is not a captured property scan.</p>
+    </footer>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+  </main>
+  <dialog id="help-dialog">
+    <div class="dialog-head"><h2>Explore the panoramic demo</h2><button data-close aria-label="Close help">×</button></div>
+    <p>Drag with your mouse or finger to look in any direction. Use scroll, pinch or the + / − buttons to change the field of view. Arrow keys turn the view when it has focus.</p>
+    <p>Choose another room using the floor marker or the room cards. Each room has a fixed panoramic viewpoint; you cannot walk freely within a photograph.</p>
+    <p><strong>AI-generated concept:</strong> these views were generated from the original listing photographs. Unseen details and connections are inferred. Some distortions or seams may be visible, especially at the ceiling and floor poles.</p>
+  </dialog>
+  <dialog id="photo-dialog">
+    <div class="dialog-head"><div><span class="eyebrow">ORIGINAL LISTING PHOTOS</span><h2 id="photo-title">Living area</h2></div><button data-close aria-label="Close photos">×</button></div>
+    <img id="source-image" alt="">
+    <p id="source-caption"></p>
+    <div class="photo-controls"><button id="prev-photo">Previous</button><span id="photo-count"></span><button id="next-photo">Next</button></div>
+  </dialog>
+  <script type="module" src="./panorama.js"></script>
+</body>
+</html>

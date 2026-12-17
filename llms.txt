@@ -89,3 +89,10 @@ Hasnain builds React and Next.js interfaces, Node.js APIs, SQL-backed SaaS produ
 - [WordPress architecture decisions](https://hasnainqureshi.online/insights/headless-wordpress-vs-traditional-wordpress/)
 - [SaaS MVP scope template](https://hasnainqureshi.online/insights/saas-mvp-scope-template/)
 - [Redirect-map checker](https://hasnainqureshi.online/tools/redirect-map-checker/)
+
+## Wyerme app by Appwero
+
+- [Privacy Policy](https://hasnainqureshi.online/apps/wyerme/privacy/)
+- [Terms of Service](https://hasnainqureshi.online/apps/wyerme/terms/)
+- [Delete your Wyerme account](https://hasnainqureshi.online/apps/wyerme/delete-account/)
+- [Wyerme App](https://hasnainqureshi.online/apps/wyerme/)

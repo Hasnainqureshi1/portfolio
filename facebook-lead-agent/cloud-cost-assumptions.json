@@ -1,0 +1,18 @@
+{
+  "verifiedOn": "2026-10-31",
+  "currency": "USD",
+  "groups": 20,
+  "intervalHours": 4,
+  "days": 30,
+  "browserHeadroom": 0.2,
+  "contingency": 0.2,
+  "browser": {"baseUsd":20,"includedHours":100,"overagePerHour":0.12,"includedProxyGb":1,"proxyPerGb":12},
+  "classifier": {"model":"typesafe/jev-1.13","inputPerMillion":0.042,"outputPerMillion":0},
+  "fallback": {"model":"gpt-6.1-sol","inputPerMillion":2,"outputPerMillion":10},
+  "notes": "Jev via OpenRouter for classification, with input including state and all questions. Provider usage is authoritative. Optional OpenAI fallback retained separately. OpenRouter credit purchase fees, tax and FX are excluded. WhatsApp rates are unverified sensitivity inputs. Proxy disabled. No external API calls.",
+  "scenarios": [
+    {"name":"Lean","minutesPerGroup":0.5,"uniquePosts":3600,"inputPerPost":1500,"outputPerPost":300,"fallbackCalls":0,"fallbackInput":0,"fallbackOutput":0,"messages":180,"illustrativeMessageRate":0.01,"vmUsd":12,"otherUsd":5,"proxyEnabled":false,"proxyGb":0},
+    {"name":"Expected","minutesPerGroup":2,"uniquePosts":18000,"inputPerPost":1500,"outputPerPost":300,"fallbackCalls":360,"fallbackInput":6000,"fallbackOutput":900,"messages":300,"illustrativeMessageRate":0.02,"vmUsd":12,"otherUsd":5,"proxyEnabled":false,"proxyGb":0},
+    {"name":"Stress","minutesPerGroup":5,"uniquePosts":54000,"inputPerPost":3000,"outputPerPost":1000,"fallbackCalls":1800,"fallbackInput":12000,"fallbackOutput":1800,"messages":900,"illustrativeMessageRate":0.08,"vmUsd":24,"otherUsd":10,"proxyEnabled":false,"proxyGb":0}
+  ]
+}

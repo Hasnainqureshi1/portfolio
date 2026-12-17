@@ -1,0 +1,102 @@
+{
+  "title": "Property A",
+  "mode": "Interactive photo tour",
+  "defaultRoom": "living",
+  "defaultView": "living-15",
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living area",
+      "defaultView": "living-15",
+      "views": [
+        {
+          "id": "living-15",
+          "sourcePhoto": 15,
+          "src": "assets/living-15.jpeg",
+          "label": "Toward the window alcove",
+          "alt": "Dark brown plank flooring, pale walls, textured sloping ceiling and bright window alcove. An interior doorway is visible on the left.",
+          "description": "Dark brown plank flooring, pale walls, textured sloping ceiling and bright window alcove. An interior doorway is visible on the left."
+        },
+        {
+          "id": "living-16",
+          "sourcePhoto": 16,
+          "src": "assets/living-16.jpeg",
+          "label": "Window alcove and entry",
+          "alt": "Wide living-area view showing the window alcove on the left and entrance door on the right.",
+          "description": "Wide living-area view showing the window alcove on the left and entrance door on the right."
+        },
+        {
+          "id": "living-17",
+          "sourcePhoto": 17,
+          "src": "assets/living-17.jpeg",
+          "label": "Window alcove detail",
+          "alt": "Large window with horizontal blinds, side window, pale walls and dark flooring.",
+          "description": "Large window with horizontal blinds, side window, pale walls and dark flooring."
+        },
+        {
+          "id": "living-18",
+          "sourcePhoto": 18,
+          "src": "assets/living-18.jpeg",
+          "label": "Living area from the entry side",
+          "alt": "Long pale wall, dark plank floor and window alcove beyond; the entrance door is visible at the left.",
+          "description": "Long pale wall, dark plank floor and window alcove beyond; the entrance door is visible at the left."
+        },
+        {
+          "id": "living-19",
+          "sourcePhoto": 19,
+          "src": "assets/living-19.jpeg",
+          "label": "Entry and dining side",
+          "alt": "Entrance door, kitchen half-wall and counter, dark cabinets and white dining pendant.",
+          "description": "Entrance door, kitchen half-wall and counter, dark cabinets and white dining pendant."
+        },
+        {
+          "id": "living-20",
+          "sourcePhoto": 20,
+          "src": "assets/living-20.jpeg",
+          "label": "Reverse view toward kitchen",
+          "alt": "Broad view across the living floor toward the kitchen half-wall and dining pendant.",
+          "description": "Broad view across the living floor toward the kitchen half-wall and dining pendant."
+        },
+        {
+          "id": "living-21",
+          "sourcePhoto": 21,
+          "src": "assets/living-21.jpeg",
+          "label": "Alcove looking inward",
+          "alt": "Window at the left, living area and kitchen ahead, and an interior doorway at the right.",
+          "description": "Window at the left, living area and kitchen ahead, and an interior doorway at the right."
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "defaultView": "bedroom-22",
+      "views": [
+        {
+          "id": "bedroom-22",
+          "sourcePhoto": 22,
+          "src": "assets/bedroom-22.jpeg",
+          "label": "Bedroom overview",
+          "alt": "White ceiling fan, dark plank flooring, window blinds and an open doorway toward a brighter adjoining area.",
+          "description": "White ceiling fan, dark plank flooring, window blinds and an open doorway toward a brighter adjoining area."
+        },
+        {
+          "id": "bedroom-26",
+          "sourcePhoto": 26,
+          "src": "assets/bedroom-26.jpeg",
+          "label": "Bedroom alternate angle",
+          "alt": "White ceiling fan and pale walls, window ahead and broad opening at the right. The room is unfurnished.",
+          "description": "White ceiling fan and pale walls, window ahead and broad opening at the right. The room is unfurnished."
+        },
+        {
+          "id": "bedroom-27",
+          "sourcePhoto": 27,
+          "src": "assets/bedroom-27.jpeg",
+          "label": "Bedroom toward inner doors",
+          "alt": "White ceiling fan, dark plank floor, passage at the left and an open closet door near the center.",
+          "description": "White ceiling fan, dark plank floor, passage at the left and an open closet door near the center."
+        }
+      ]
+    }
+  ]
+}

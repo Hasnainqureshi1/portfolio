@@ -1,0 +1,20 @@
+{
+  "verifiedOn": "2026-10-31",
+  "currency": "USD",
+  "runtime": "local",
+  "generativeAssistance": false,
+  "groups": 20,
+  "intervalHours": 4,
+  "days": 30,
+  "browserHeadroom": 0.2,
+  "contingency": 0.2,
+  "browser": {"baseUsd":20,"includedHours":100,"overagePerHour":0.12,"includedProxyGb":1,"proxyPerGb":12},
+  "classifier": {"model":"typesafe/jev-1.13","inputPerMillion":0.042,"outputPerMillion":0},
+  "fallback": {"model":"gpt-6.1-sol","inputPerMillion":2,"outputPerMillion":10},
+  "notes": "Active laptop pilot: no cloud-browser, VM, WhatsApp or generative usage. Browser rates retained for explicit cloud overrides only, ignored in local mode. Each scenario can override groups. Jev input includes state/questions/all passes. Electricity, internet, hardware, labor, credit-purchase fees, tax and FX excluded. Workload assumptions are not lead forecasts. No API calls.",
+  "scenarios": [
+    {"name":"Laptop pilot","groups":2,"minutesPerGroup":2,"uniquePosts":1800,"inputPerPost":1500,"outputPerPost":0,"fallbackCalls":0,"fallbackInput":0,"fallbackOutput":0,"messages":0,"illustrativeMessageRate":0,"vmUsd":0,"otherUsd":0,"proxyEnabled":false,"proxyGb":0},
+    {"name":"Laptop 20 groups","groups":20,"minutesPerGroup":2,"uniquePosts":18000,"inputPerPost":1500,"outputPerPost":0,"fallbackCalls":0,"fallbackInput":0,"fallbackOutput":0,"messages":0,"illustrativeMessageRate":0,"vmUsd":0,"otherUsd":0,"proxyEnabled":false,"proxyGb":0},
+    {"name":"Laptop heavy","groups":20,"minutesPerGroup":5,"uniquePosts":54000,"inputPerPost":3000,"outputPerPost":0,"fallbackCalls":0,"fallbackInput":0,"fallbackOutput":0,"messages":0,"illustrativeMessageRate":0,"vmUsd":0,"otherUsd":0,"proxyEnabled":false,"proxyGb":0}
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "mode": "walkable-3d",
+  "accuracy": "All dimensions, opening positions and room connectivity are unmeasured demo estimates.",
+  "units": "meters",
+  "axes": {
+    "up": "y",
+    "plan": [
+      "x",
+      "z"
+    ]
+  },
+  "seed": 71084780,
+  "player": {
+    "radius": 0.22,
+    "eyeHeight": 1.62,
+    "speed": 1.4,
+    "maxDeltaSeconds": 0.05,
+    "maxSubstep": 0.05,
+    "fov": 65,
+    "near": 0.05,
+    "far": 60
+  },
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living area",
+      "spawn": [
+        1.7,
+        1.62,
+        1.8
+      ],
+      "lookDirection": [
+        0,
+        0,
+        1
+      ],
+      "references": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "spawn": [
+        6,
+        1.62,
+        4.1
+      ],
+      "lookDirection": [
+        0,
+        0,
+        1
+      ],
+      "references": [
+        22,
+        26,
+        27
+      ]
+    }
+  ],
+  "floors": [
+    {
+      "id": "living-main",
+      "room": "living",
+      "bounds": [
+        0,
+        4.2,
+        0,
+        6.2
+      ],
+      "ceiling": {
+        "type": "slopeZ",
+        "atMinZ": 2.55,
+        "atMaxZ": 3.05
+      }
+    },
+    {
+      "id": "living-alcove",
+      "room": "living",
+      "bounds": [
+        0,
+        2.4,
+        6.2,
+        7.6
+      ],
+      "ceiling": {
+        "type": "flat",
+        "height": 2.55
+      }
+    },
+    {
+      "id": "bedroom",
+      "room": "bedroom",
+      "bounds": [
+        4.35,
+        7.75,
+        3.2,
+        7.6
+      ],
+      "ceiling": {
+        "type": "flat",
+        "height": 2.55
+      }
+    },
+    {
+      "id": "threshold",
+      "room": null,
+      "bounds": [
+        4.2,
+        4.35,
+        4.6,
+        5.6
+      ],
+      "ceiling": {
+        "type": "flat",
+        "height": 2.15
+      }
+    }
+  ],
+  "boundsFormat": "[minX,maxX,minZ,maxZ]; wall endpoints are [x,z]; opening distances measured along segment from start",
+  "walls": [
+    {
+      "id": "living-south",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        4.2,
+        0
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "living-west",
+      "start": [
+        0,
+        0
+      ],
+      "end": [
+        0,
+        6.2
+      ],
+      "topHeights": [
+        2.55,
+        3.05
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "living-east",
+      "start": [
+        4.2,
+        0
+      ],
+      "end": [
+        4.2,
+        6.2
+      ],
+      "topHeights": [
+        2.55,
+        3.05
+      ],
+      "thickness": 0.15,
+      "opening": {
+        "kind": "door",
+        "from": 4.6,
+        "to": 5.6,
+        "sill": 0,
+        "head": 2.15,
+        "collideAcross": false
+      }
+    },
+    {
+      "id": "living-north-return",
+      "start": [
+        2.4,
+        6.2
+      ],
+      "end": [
+        4.2,
+        6.2
+      ],
+      "topHeights": [
+        3.05,
+        3.05
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "alcove-west",
+      "start": [
+        0,
+        6.2
+      ],
+      "end": [
+        0,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15,
+      "opening": {
+        "kind": "window",
+        "from": 0.25,
+        "to": 1.05,
+        "sill": 0.75,
+        "head": 2.25,
+        "collideAcross": true
+      }
+    },
+    {
+      "id": "alcove-north",
+      "start": [
+        0,
+        7.6
+      ],
+      "end": [
+        2.4,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15,
+      "opening": {
+        "kind": "window",
+        "from": 0.25,
+        "to": 2.15,
+        "sill": 0.75,
+        "head": 2.25,
+        "collideAcross": true
+      }
+    },
+    {
+      "id": "alcove-east",
+      "start": [
+        2.4,
+        6.2
+      ],
+      "end": [
+        2.4,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "bedroom-west",
+      "start": [
+        4.35,
+        3.2
+      ],
+      "end": [
+        4.35,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15,
+      "opening": {
+        "kind": "door",
+        "from": 1.4,
+        "to": 2.4,
+        "sill": 0,
+        "head": 2.15,
+        "collideAcross": false
+      }
+    },
+    {
+      "id": "bedroom-south",
+      "start": [
+        4.35,
+        3.2
+      ],
+      "end": [
+        7.75,
+        3.2
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "bedroom-east",
+      "start": [
+        7.75,
+        3.2
+      ],
+      "end": [
+        7.75,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15
+    },
+    {
+      "id": "bedroom-north",
+      "start": [
+        4.35,
+        7.6
+      ],
+      "end": [
+        7.75,
+        7.6
+      ],
+      "topHeights": [
+        2.55,
+        2.55
+      ],
+      "thickness": 0.15,
+      "opening": {
+        "kind": "window",
+        "from": 0.95,
+        "to": 2.25,
+        "sill": 0.85,
+        "head": 2.15,
+        "collideAcross": true
+      }
+    }
+  ],
+  "specialGeometry": [
+    {
+      "id": "alcove-soffit",
+      "plane": "z",
+      "value": 6.2,
+      "xRange": [
+        0,
+        2.4
+      ],
+      "yRange": [
+        2.55,
+        3.05
+      ],
+      "floorCollider": false
+    },
+    {
+      "id": "threshold-side-south",
+      "plane": "z",
+      "value": 4.6,
+      "xRange": [
+        4.2,
+        4.35
+      ],
+      "yRange": [
+        0,
+        2.15
+      ],
+      "floorCollider": true
+    },
+    {
+      "id": "threshold-side-north",
+      "plane": "z",
+      "value": 5.6,
+      "xRange": [
+        4.2,
+        4.35
+      ],
+      "yRange": [
+        0,
+        2.15
+      ],
+      "floorCollider": true
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fan",
+      "position": [
+        6.05,
+        2.3,
+        5.55
+      ],
+      "radius": 0.55,
+      "blades": 5,
+      "floorCollider": false
+    },
+    {
+      "id": "pendant",
+      "position": [
+        3.25,
+        2.25,
+        1.7
+      ],
+      "floorCollider": false
+    },
+    {
+      "id": "kitchen-context",
+      "bounds": [
+        2.25,
+        4,
+        0.15,
+        0.75
+      ],
+      "maxHeight": 2.2,
+      "counterHeight": 0.92,
+      "floorCollider": true
+    }
+  ],
+  "disclosure": "3D preview · Estimated from photos",
+  "assumptions": [
+    "Room dimensions and connection are estimated.",
+    "Kitchen is shallow contextual geometry, not an explorable third room.",
+    "Closet and entry are blocked simplified scenery.",
+    "Exterior is illustrative.",
+    "Procedural surfaces approximate photographed finishes; they are not exact texture captures."
+  ]
+}

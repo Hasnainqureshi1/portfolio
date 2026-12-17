@@ -1,0 +1,4 @@
+node_modules/
+.preview-profile/
+.preview-profile-*/
+browser-report.json
